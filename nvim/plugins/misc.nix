@@ -16,5 +16,13 @@
 		noice = {
 			enable = false;
 		};
+
+		toggleterm = {
+			enable = true;
+			settings = {
+				open_mapping.__raw = "[[<leader>t]]";
+				# direction = "float";
+			};
+		};
 	};
 }

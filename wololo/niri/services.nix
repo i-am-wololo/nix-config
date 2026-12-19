@@ -5,7 +5,7 @@
 			timeouts = [
 				{
 					timeout = 300;
-					command = "${pkgs.swaylock-effects}/bin/swaylock -f --screenshot --indicator --effect-blur 7x3";
+					command = "${pkgs.hyprlock}/bin/hyprlock &";
 				}
 				{
 					timeout = 660;
@@ -14,7 +14,7 @@
 			];
 
 			events = {
-					before-sleep = "${pkgs.swaylock-effects}/bin/swaylock -f --screenshot --indicator --effect-blur 7x3";
+					before-sleep = "${pkgs.hyprlock}/bin/hyprlock &";
 				};
 		};
 
@@ -28,9 +28,9 @@
 			];
 		};
 
-		polkit-gnome = {
-			enable = true;
-		};
+	# polkit-gnome = {
+		# 	enable = true;
+		# };
 		
 		wlsunset = {
 			enable = true;

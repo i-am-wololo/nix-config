@@ -62,7 +62,7 @@ nixConfig = {
 		};
   };
 
-  outputs = { self, nixpkgs, niri, nixcord, home-manager, nixvim, nur, lanzaboote, spicetify-nix, sops-nix, helium, nu, ... }@inputs: {
+  outputs = { self, nixpkgs, niri, nixcord, home-manager, nixvim, nur, lanzaboote, spicetify-nix, sops-nix, helium, nu, prism, ... }@inputs: {
 
 
     nixosConfigurations.nixos =  let

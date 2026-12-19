@@ -7,6 +7,7 @@
 		tor-browser
 		pear-desktop
 		lazygit
+		kew
 		unrar-wrapper
 		p7zip
 		logisim-evolution
@@ -14,6 +15,7 @@
 		wl-clipboard-x11
 		feather
 		tor
+		rmpc
 
 	]++ [
 		helium.packages.${pkgs.stdenv.hostPlatform.system}.default

@@ -5,9 +5,13 @@
 				layout = "us,fr";
 				options = "grp:alt_space_toggle";
 			};
+		input.touchpad = {
+				tap = true;
+				natural-scroll = true;
+			};
 		binds =  with config.lib.niri.actions; {
 			"Mod+Return".action.spawn = "footclient";
-			"Mod+d".action.spawn = ["rofi" "-show" "drun"];
+			"Mod+d".action.spawn = ["anyrun"];
 
 			"Mod+q".action = close-window;
 

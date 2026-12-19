@@ -21,28 +21,30 @@
 			fakeNitro.enable = true;
 			betterActivities.enable = true;
 			questify = {
-				enable = true;
+				
 				allowChangingDangerousSettings = true;
 				autoCompleteQuestTypes = {
 					ACHIVEMENT_IN_ACTIVITY = true;
 					PLAY_ACTIVITY = true;
+					PLAY_ON_DESKTOP = true;
 					WATCH_VIDEO_ON_MOBILE = true;
 					WATCH_VIDEO = true;
-
 				};
+				completeVideoQuestsQuicker = true;
 			};
-			messageLoggerEnhanced.enable = true;
 			noBlockedMessages.enable = true;
 			richMagnetLinks.enable = true;
+			volumeBooster.enable = true;
 			equicordHelper.enable = true;
-
 		};
 
 		themeLinks = [
 			"https://raw.githubusercontent.com/refact0r/system24/refs/heads/main/theme/system24.theme.css"
+
+			"https://raw.githubusercontent.com/i-am-wololo/system24-variant/refs/heads/main/system24.dragon.theme.css"
 		];
 		enabledThemeLinks = [
-			"https://raw.githubusercontent.com/refact0r/system24/refs/heads/main/theme/system24.theme.css"
+				"https://raw.githubusercontent.com/i-am-wololo/system24-variant/refs/heads/main/system24.dragon.theme.css"
 		];
 	};
 

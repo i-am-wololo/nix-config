@@ -4,13 +4,19 @@
 		
 		{
 			action = "<CMD>Pick files <CR>";
-			key = "<leader>ff";
+			key = "<leader>pf";
+			mode = ["n"];
+		}
+
+		{
+			action = "<CMD>Pick buffers <CR>";
+			key = "<leader>pb";
 			mode = ["n"];
 		}
 
 		{
 			action = "<CMD>Pick grep_live <CR>";
-			key = "<leader>fg";
+			key = "<leader>pg";
 			mode = ["n"];
 		}
 

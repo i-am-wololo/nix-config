@@ -5,7 +5,7 @@
 }
 
 window#waybar {
-    background-color: rgba(0, 0, 0, 0);
+		background-color: #161616;
     color: #ffffff;
     transition-property: background-color;
     transition-duration: .5s;
@@ -135,8 +135,8 @@ button:hover {
 .modules-right,
 .modules-center
 {
-	background-color: #161616;
-	border-radius: 25px;
+	background-color: #1F1F28;
+	border-radius: 10px;
 }
 
 
@@ -293,8 +293,8 @@ label:focus {
 }
 
 #keyboard-state {
-    background: #97e1ad;
-    color: #000000;
+    /* background: #97e1ad; */
+    /* color: #000000; */
     padding: 0 0px;
     margin: 0 5px;
     min-width: 16px;

@@ -6,32 +6,23 @@
 				ts_ls = {
 					enable = true;
 				};
-				qmlls.enable = true;
 				rust_analyzer = {
 					enable = true;
-					installCargo = true;
-					installRustc = true;
+					# installCargo = true;
+					# installRustc = true;
 				};
-				tinymist.enable = true;
 				texlab.enable = true;
+				tinymist.enable = true;
 				basedpyright.enable = true;
-
 				nixd.enable = true;
-				nim_langserver.enable = true;
-				cmake.enable = true;
 				emmet_language_server.enable = true;
-
-
 				mesonlsp.enable = true;
 				clangd.enable = true;	
 				zls = {
 					enable = true;
 					packageFallback = true;
 				};
-				ghcide = {
-					enable = false;
-					packageFallback = true;
-				};
+				slint_lsp.enable = true;
 			};
 			keymaps = {
 			};

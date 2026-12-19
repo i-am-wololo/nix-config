@@ -12,7 +12,6 @@
   ];
 
 	home.stateVersion = "26.05";
-	services.gnome-keyring.enable = true;
 
 
 	gtk = {
@@ -27,12 +26,15 @@
 		};
 	};
 
+
   programs = {
 		zsh = {
 			enable = true;
 			autosuggestion.enable = true;
 			syntaxHighlighting.enable = true;
 		};
+		gpg.enable = true;
+
 
   	starship = {
      	enable = true;
@@ -125,6 +127,7 @@
 				powerBar
 			];
 			wayland = true;
+			colorScheme = "TokyoNight";
 			theme = spicePkgs.themes.text;
 		};
 

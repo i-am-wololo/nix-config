@@ -64,6 +64,8 @@
   # Enable OpenGL
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
+	
+	hardware.uinput.enable =  true;
 
 	virtualisation = {
 		libvirtd.enable = true;
@@ -105,7 +107,7 @@
   users.users.wololo = {
     isNormalUser = true;
     description = "wololo";
-    extraGroups = [ "networkmanager" "wheel" "libvirtd" "gamemode" "docker" "scanner" "lp"];
+    extraGroups = [ "networkmanager" "wheel" "libvirtd" "gamemode" "docker" "scanner" "lp" "uinput"];
 		shell = pkgs.zsh;
   };
 
@@ -173,10 +175,10 @@
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;;
-  # programs.gnupg.agent = {
-  #   enable = true;
-  #   enableSSHSupport = true;
-  # };
+  programs.gnupg.agent = {
+    enable = true;
+    enableSSHSupport = true;
+  };
 
   # List services that you want to enable:
 
@@ -184,6 +186,11 @@
     enable = true;
 		tod.driver = pkgs.libfprint-2-tod1-goodix;
   };
+
+security.pam.services.hyprlock = {};
+security.pam.services.hyprlock.rules.auth.fprintd.order = config.security.pam.services.hyprlock.rules.auth.unix.order + 51;
+security.pam.services.swaylock.rules.auth.fprintd.order = config.security.pam.services.swaylock.rules.auth.unix.order + 50;
+
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
 
